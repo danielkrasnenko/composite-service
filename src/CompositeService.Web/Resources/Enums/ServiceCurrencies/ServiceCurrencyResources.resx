@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="Usd" xml:space="preserve">
+        <value>US Dollar</value>
+    </data>
+    <data name="Eur" xml:space="preserve">
+        <value>Euro</value>
+    </data>
+    <data name="Gbp" xml:space="preserve">
+        <value>UK Pound Sterling</value>
+    </data>
+    <data name="Cad" xml:space="preserve">
+        <value>Canadian Dollar</value>
+    </data>
+    <data name="Aud" xml:space="preserve">
+        <value>Australian Dollar</value>
+    </data>
+    <data name="Nzd" xml:space="preserve">
+        <value>New Zealand Dollar</value>
+    </data>
+    <data name="Aed" xml:space="preserve">
+        <value>UAE Dirham</value>
+    </data>
+    <data name="Chf" xml:space="preserve">
+        <value>Swiss Franc</value>
+    </data>
+    <data name="Dkk" xml:space="preserve">
+        <value>Danish Krone</value>
+    </data>
+    <data name="Sek" xml:space="preserve">
+        <value>Swedish Krona</value>
+    </data>
+    <data name="Nok" xml:space="preserve">
+        <value>Norwegian Krone</value>
+    </data>
+    <data name="Hrk" xml:space="preserve">
+        <value>Croatian Kuna</value>
+    </data>
+    <data name="Czk" xml:space="preserve">
+        <value>Czech Koruna</value>
+    </data>
+    <data name="Pln" xml:space="preserve">
+        <value>Polish Zloty</value>
+    </data>
+    <data name="Eek" xml:space="preserve">
+        <value>Estonian Kroon</value>
+    </data>
+    <data name="Lvl" xml:space="preserve">
+        <value>Latvian Lats</value>
+    </data>
+    <data name="Ltl" xml:space="preserve">
+        <value>Lithuanian Litas</value>
+    </data>
+    <data name="Bgn" xml:space="preserve">
+        <value>Bulgarian Lev</value>
+    </data>
+    <data name="Huf" xml:space="preserve">
+        <value>Hungarian Forint</value>
+    </data>
+    <data name="Mkd" xml:space="preserve">
+        <value>Macedonian Denar</value>
+    </data>
+    <data name="Ron" xml:space="preserve">
+        <value>Romanian Leu</value>
+    </data>
+    <data name="Rsd" xml:space="preserve">
+        <value>Serbian Dinar</value>
+    </data>
+    <data name="Isk" xml:space="preserve">
+        <value>Icelandic Krona</value>
+    </data>
+    <data name="All" xml:space="preserve">
+        <value>Albanian Lek</value>
+    </data>
+    <data name="Gel" xml:space="preserve">
+        <value>Georgian Lari</value>
+    </data>
+    <data name="Hkd" xml:space="preserve">
+        <value>Hong Kong Dollar</value>
+    </data>
+    <data name="Uah" xml:space="preserve">
+        <value>Ukrainian Hryvnia</value>
+    </data>
+    <data name="Sgd" xml:space="preserve">
+        <value>Singapore Dollar</value>
+    </data>
+    <data name="Bhd" xml:space="preserve">
+        <value>Bahraini Dinar</value>
+    </data>
+    <data name="Kwd" xml:space="preserve">
+        <value>Kuwaiti Dinar</value>
+    </data>
+    <data name="Lbp" xml:space="preserve">
+        <value>Lebanese Pound</value>
+    </data>
+    <data name="Qar" xml:space="preserve">
+        <value>Qatari Rial</value>
+    </data>
+    <data name="Sar" xml:space="preserve">
+        <value>Saudi Riyal</value>
+    </data>
+    <data name="Twd" xml:space="preserve">
+        <value>New Taiwan Dollar</value>
+    </data>
+    <data name="Bnd" xml:space="preserve">
+        <value>Brunei Dollar</value>
+    </data>
+</root>

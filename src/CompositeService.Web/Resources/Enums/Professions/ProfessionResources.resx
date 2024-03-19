@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="HairStylist" xml:space="preserve">
+        <value>Hair Stylist</value>
+    </data>
+    <data name="Barber" xml:space="preserve">
+        <value>Barber</value>
+    </data>
+    <data name="MakeupArtist" xml:space="preserve">
+        <value>Makeup Artist</value>
+    </data>
+    <data name="HairColorist" xml:space="preserve">
+        <value>Hair Colourist</value>
+    </data>
+    <data name="NailArtist" xml:space="preserve">
+        <value>Nail Artist</value>
+    </data>
+    <data name="NailTechnician" xml:space="preserve">
+        <value>Nail Technician</value>
+    </data>
+    <data name="LashArtist" xml:space="preserve">
+        <value>Lash Artist</value>
+    </data>
+    <data name="LashTechnician" xml:space="preserve">
+        <value>Lash Technician</value>
+    </data>
+    <data name="BrowArtist" xml:space="preserve">
+        <value>Brow Artist</value>
+    </data>
+    <data name="BrowTechnician" xml:space="preserve">
+        <value>Brow Technician</value>
+    </data>
+    <data name="Braider" xml:space="preserve">
+        <value>Braider</value>
+    </data>
+    <data name="Esthetician" xml:space="preserve">
+        <value>Aesthetician</value>
+    </data>
+    <data name="Cosmetologist" xml:space="preserve">
+        <value>Cosmetologist</value>
+    </data>
+    <data name="TattooArtist" xml:space="preserve">
+        <value>Tattoo Artist</value>
+    </data>
+    <data name="BodyPiercer" xml:space="preserve">
+        <value>Body Piercer</value>
+    </data>
+    <data name="Trichologist" xml:space="preserve">
+        <value>Trichologist</value>
+    </data>
+    <data name="LaserHairRemovalTechnician" xml:space="preserve">
+        <value>Laser Hair Removal Tech</value>
+    </data>
+    <data name="MessageTherapist" xml:space="preserve">
+        <value>Message Therapist</value>
+    </data>
+    <data name="SpaTherapist" xml:space="preserve">
+        <value>Spa Therapist</value>
+    </data>
+    <data name="Dentist" xml:space="preserve">
+        <value>Dentist</value>
+    </data>
+    <data name="DentalSurgeon" xml:space="preserve">
+        <value>Dental Surgeon</value>
+    </data>
+</root>

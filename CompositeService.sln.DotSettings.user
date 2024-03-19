@@ -1,0 +1,12 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FProfessions_002FProfessionResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FProfileLanguages_002FProfileLanguageResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FServiceCurrencies_002FServiceCurrencyResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FServiceTiers_002FServiceTierResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FSpecializations_002FSpecializationResources/@EntryIndexedValue">True</s:Boolean>
+	
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FUserToProfileReportCauses_002FUserToProfileReportCauseResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FEnums_002FUserToServiceReportCauses_002FUserToServiceReportCauseResources/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/CheckedGroups/=src_002FCompositeService_002EWeb_002FResources_002FExceptions_002FExceptionResources/@EntryIndexedValue">True</s:Boolean>
+	<s:String x:Key="/Default/ResxEditorPersonal/DisabledLanguages/@EntryValue">ru-ru</s:String>
+	<s:Boolean x:Key="/Default/ResxEditorPersonal/Initialized/@EntryValue">True</s:Boolean></wpf:ResourceDictionary>

@@ -1,0 +1,119 @@
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="Usd" xml:space="preserve">
+        <value>Американский доллар</value>
+    </data>
+    <data name="Eur" xml:space="preserve">
+        <value>Евро</value>
+    </data>
+    <data name="Gbp" xml:space="preserve">
+        <value>Британский фунт</value>
+    </data>
+    <data name="Cad" xml:space="preserve">
+        <value>Канадский доллар</value>
+    </data>
+    <data name="Aud" xml:space="preserve">
+        <value>Австралийский доллар</value>
+    </data>
+    <data name="Nzd" xml:space="preserve">
+        <value>Новозеландский доллар</value>
+    </data>
+    <data name="Aed" xml:space="preserve">
+        <value>Дирхам ОАЭ</value>
+    </data>
+    <data name="Chf" xml:space="preserve">
+        <value>Швейцарский франк</value>
+    </data>
+    <data name="Dkk" xml:space="preserve">
+        <value>Датская крона</value>
+    </data>
+    <data name="Sek" xml:space="preserve">
+        <value>Шведская крона</value>
+    </data>
+    <data name="Nok" xml:space="preserve">
+        <value>Норвежская крона</value>
+    </data>
+    <data name="Hrk" xml:space="preserve">
+        <value>Хорватская куна</value>
+    </data>
+    <data name="Czk" xml:space="preserve">
+        <value>Чешская крона</value>
+    </data>
+    <data name="Pln" xml:space="preserve">
+        <value>Польский злотый</value>
+    </data>
+    <data name="Eek" xml:space="preserve">
+        <value>Эстонская крона</value>
+    </data>
+    <data name="Lvl" xml:space="preserve">
+        <value>Латвийский лат</value>
+    </data>
+    <data name="Ltl" xml:space="preserve">
+        <value>Литовский лит</value>
+    </data>
+    <data name="Bgn" xml:space="preserve">
+        <value>Болгарский лев</value>
+    </data>
+    <data name="Huf" xml:space="preserve">
+        <value>Венгерский форинт</value>
+    </data>
+    <data name="Mkd" xml:space="preserve">
+        <value>Македонский денар</value>
+    </data>
+    <data name="Ron" xml:space="preserve">
+        <value>Румынский лей</value>
+    </data>
+    <data name="Rsd" xml:space="preserve">
+        <value>Сербский динар</value>
+    </data>
+    <data name="Isk" xml:space="preserve">
+        <value>Исландская крона</value>
+    </data>
+    <data name="All" xml:space="preserve">
+        <value>Албанский лек</value>
+    </data>
+    <data name="Gel" xml:space="preserve">
+        <value>Грузинский лари</value>
+    </data>
+    <data name="Hkd" xml:space="preserve">
+        <value>Гонконгский доллар</value>
+    </data>
+    <data name="Uah" xml:space="preserve">
+        <value>Украинская гривна</value>
+    </data>
+    <data name="Sgd" xml:space="preserve">
+        <value>Сингапурский доллар</value>
+    </data>
+    <data name="Bhd" xml:space="preserve">
+        <value>Бахрейнский динар</value>
+    </data>
+    <data name="Kwd" xml:space="preserve">
+        <value>Кувейтский динар</value>
+    </data>
+    <data name="Lbp" xml:space="preserve">
+        <value>Ливанский фунт</value>
+    </data>
+    <data name="Qar" xml:space="preserve">
+        <value>Катарский риал</value>
+    </data>
+    <data name="Sar" xml:space="preserve">
+        <value>Саудовский риал</value>
+    </data>
+    <data name="Twd" xml:space="preserve">
+        <value>Новый тайваньский доллар</value>
+    </data>
+    <data name="Bnd" xml:space="preserve">
+        <value>Брунейский доллар</value>
+    </data>
+</root>

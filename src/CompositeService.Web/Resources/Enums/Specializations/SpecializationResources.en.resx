@@ -1,0 +1,158 @@
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="CurlyHair" xml:space="preserve">
+        <value>Curly hair</value>
+    </data>
+    <data name="BlondeHair" xml:space="preserve">
+        <value>Blonde hair</value>
+    </data>
+    <data name="HairExtensions" xml:space="preserve">
+        <value>Hair extensions</value>
+    </data>
+    <data name="BridalHair" xml:space="preserve">
+        <value>Bridal hair</value>
+    </data>
+    <data name="Coloring" xml:space="preserve">
+        <value>Coloring</value>
+    </data>
+    <data name="Texturizing" xml:space="preserve">
+        <value>Texturizing</value>
+    </data>
+    <data name="PrecisionCutting" xml:space="preserve">
+        <value>Precision cutting</value>
+    </data>
+    <data name="ClassicBarbering" xml:space="preserve">
+        <value>Classic barbering</value>
+    </data>
+    <data name="BeardStylingAndGrooming" xml:space="preserve">
+        <value>Beard styling and grooming</value>
+    </data>
+    <data name="RazorServices" xml:space="preserve">
+        <value>Razor services</value>
+    </data>
+    <data name="HairTexture" xml:space="preserve">
+        <value>Hair texture</value>
+    </data>
+    <data name="CreativeHairDesign" xml:space="preserve">
+        <value>Creative hair design</value>
+    </data>
+    <data name="BridalMakeup" xml:space="preserve">
+        <value>Bridal makeup</value>
+    </data>
+    <data name="SpecialEffectsMakeup" xml:space="preserve">
+        <value>Special effects makeup</value>
+    </data>
+    <data name="FashionMakeup" xml:space="preserve">
+        <value>Fashion makeup</value>
+    </data>
+    <data name="AcrylicNailExtensions" xml:space="preserve">
+        <value>Acrylic nail extensions</value>
+    </data>
+    <data name="GelNailExtensions" xml:space="preserve">
+        <value>Gel nail extensions</value>
+    </data>
+    <data name="Manicures" xml:space="preserve">
+        <value>Manicures</value>
+    </data>
+    <data name="Pedicures" xml:space="preserve">
+        <value>Pedicures</value>
+    </data>
+    <data name="LashExtensions" xml:space="preserve">
+        <value>Lash extensions</value>
+    </data>
+    <data name="LashLiftAndTint" xml:space="preserve">
+        <value>Lash lift and tint</value>
+    </data>
+    <data name="Microblading" xml:space="preserve">
+        <value>Microblading</value>
+    </data>
+    <data name="EyebrowShapingAndTinting" xml:space="preserve">
+        <value>Eyebrow shaping and tinting</value>
+    </data>
+    <data name="Cornrows" xml:space="preserve">
+        <value>Cornrows</value>
+    </data>
+    <data name="BoxBraidsAndTwists" xml:space="preserve">
+        <value>Box braids and twists</value>
+    </data>
+    <data name="SkinCare" xml:space="preserve">
+        <value>Skin care</value>
+    </data>
+    <data name="FacialTreatments" xml:space="preserve">
+        <value>Facial treatments</value>
+    </data>
+    <data name="BodyTreatment" xml:space="preserve">
+        <value>Body treatment</value>
+    </data>
+    <data name="RealismTattoos" xml:space="preserve">
+        <value>Realism tattoos</value>
+    </data>
+    <data name="TraditionalTattoos" xml:space="preserve">
+        <value>Traditional tattoos</value>
+    </data>
+    <data name="EarPiercing" xml:space="preserve">
+        <value>Ear piercing</value>
+    </data>
+    <data name="MicrodermalPiercing" xml:space="preserve">
+        <value>Microdermal piercing</value>
+    </data>
+    <data name="FacialHairRemoval" xml:space="preserve">
+        <value>Facial hair removal</value>
+    </data>
+    <data name="BodyHairRemoval" xml:space="preserve">
+        <value>Body hair removal</value>
+    </data>
+    <data name="SportsMassage" xml:space="preserve">
+        <value>Sports massage</value>
+    </data>
+    <data name="DeepTissueMassage" xml:space="preserve">
+        <value>Deep tissue massage</value>
+    </data>
+    <data name="Aromatherapy" xml:space="preserve">
+        <value>Aromatherapy</value>
+    </data>
+    <data name="Hydrotherapy" xml:space="preserve">
+        <value>Hydrotherapy</value>
+    </data>
+    <data name="CosmeticDentistry" xml:space="preserve">
+        <value>Cosmetic dentistry</value>
+    </data>
+    <data name="PediatricDentistry" xml:space="preserve">
+        <value>Pediatric dentistry</value>
+    </data>
+    <data name="Orthodontics" xml:space="preserve">
+        <value>Orthodontics</value>
+    </data>
+    <data name="Periodontics" xml:space="preserve">
+        <value>Periodontics</value>
+    </data>
+    <data name="Endodontics" xml:space="preserve">
+        <value>Endodontics</value>
+    </data>
+    <data name="OralAndMaxillofacialSurgery" xml:space="preserve">
+        <value>Oral and maxillofacial surgery</value>
+    </data>
+    <data name="Implantology" xml:space="preserve">
+        <value>Implantology</value>
+    </data>
+    <data name="OralPathology" xml:space="preserve">
+        <value>Oral pathology</value>
+    </data>
+    <data name="ReconstructiveSurgery" xml:space="preserve">
+        <value>Reconstructive surgery</value>
+    </data>
+    <data name="SedationDentistry" xml:space="preserve">
+        <value>Sedation dentistry</value>
+    </data>
+</root>

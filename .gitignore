@@ -1,0 +1,13 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Custom
+src/CompositeService.Web/appsettings.Development.json
+src/CompositeService.Web/CompositeService.Web.xml
+
+# IDEs and editors
+/.idea
+.vs
