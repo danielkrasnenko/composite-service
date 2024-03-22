@@ -1,4 +1,4 @@
-<root>
+﻿<root>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -12,108 +12,108 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
     <data name="En" xml:space="preserve">
-        <value>English</value>
+        <value>Английский</value>
     </data>
     <data name="Es" xml:space="preserve">
-        <value>Spanish</value>
+        <value>Испанский</value>
     </data>
     <data name="Fr" xml:space="preserve">
-        <value>French</value>
+        <value>Французский</value>
     </data>
     <data name="De" xml:space="preserve">
-        <value>German</value>
+        <value>Немецкий</value>
     </data>
     <data name="Pt" xml:space="preserve">
-        <value>Portuguese</value>
+        <value>Португальский</value>
     </data>
     <data name="Ru" xml:space="preserve">
-        <value>Russian</value>
+        <value>Русский</value>
     </data>
     <data name="Uk" xml:space="preserve">
-        <value>Ukrainian</value>
+        <value>Украинский</value>
     </data>
     <data name="Nl" xml:space="preserve">
-        <value>Dutch</value>
+        <value>Нидерландский</value>
     </data>
     <data name="Sv" xml:space="preserve">
-        <value>Swedish</value>
+        <value>Шведский</value>
     </data>
     <data name="No" xml:space="preserve">
-        <value>Norwegian</value>
+        <value>Норвежский</value>
     </data>
     <data name="It" xml:space="preserve">
-        <value>Italian</value>
+        <value>Итальянский</value>
     </data>
     <data name="Cs" xml:space="preserve">
-        <value>Czech</value>
+        <value>Чешский</value>
     </data>
     <data name="El" xml:space="preserve">
-        <value>Greek</value>
+        <value>Греческий</value>
     </data>
     <data name="Da" xml:space="preserve">
-        <value>Danish</value>
+        <value>Датский</value>
     </data>
     <data name="Fi" xml:space="preserve">
-        <value>Finnish</value>
+        <value>Финский</value>
     </data>
     <data name="Pl" xml:space="preserve">
-        <value>Polish</value>
+        <value>Польский</value>
     </data>
     <data name="Ro" xml:space="preserve">
-        <value>Romanian</value>
+        <value>Румынский</value>
     </data>
     <data name="Sr" xml:space="preserve">
-        <value>Serbian</value>
+        <value>Сербский</value>
     </data>
     <data name="Sk" xml:space="preserve">
-        <value>Slovak</value>
+        <value>Словацкий</value>
     </data>
     <data name="Hr" xml:space="preserve">
-        <value>Croatian</value>
+        <value>Хорватский</value>
     </data>
     <data name="Sl" xml:space="preserve">
-        <value>Slovenian</value>
+        <value>Словенский</value>
     </data>
     <data name="Bg" xml:space="preserve">
-        <value>Bulgarian</value>
+        <value>Болгарский</value>
     </data>
     <data name="Hu" xml:space="preserve">
-        <value>Hungarian</value>
+        <value>Венгерский</value>
     </data>
     <data name="Et" xml:space="preserve">
-        <value>Estonian</value>
+        <value>Эстонский</value>
     </data>
     <data name="Lv" xml:space="preserve">
-        <value>Latvian</value>
+        <value>Латышский</value>
     </data>
     <data name="Lt" xml:space="preserve">
-        <value>Lithuanian</value>
+        <value>Литовский</value>
     </data>
     <data name="Mk" xml:space="preserve">
-        <value>Macedonian</value>
+        <value>Македонский</value>
     </data>
     <data name="Bs" xml:space="preserve">
-        <value>Bosnian</value>
+        <value>Боснийский</value>
     </data>
     <data name="Ka" xml:space="preserve">
-        <value>Georgian</value>
+        <value>Грузинский</value>
     </data>
     <data name="Ar" xml:space="preserve">
-        <value>Arabic</value>
+        <value>Арабский</value>
     </data>
     <data name="Zh" xml:space="preserve">
-        <value>Chinese</value>
+        <value>Китайский</value>
     </data>
     <data name="Hi" xml:space="preserve">
-        <value>Hindi</value>
+        <value>Хинди</value>
     </data>
     <data name="Ja" xml:space="preserve">
-        <value>Japanese</value>
+        <value>Японский</value>
     </data>
     <data name="Ko" xml:space="preserve">
-        <value>Korean</value>
+        <value>Корейский</value>
     </data>
     <data name="Tr" xml:space="preserve">
-        <value>Turkish</value>
+        <value>Турецкий</value>
     </data>
 </root>

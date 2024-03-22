@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CompositeService.Web.Resources.Enums.ServiceCurrencies {
+namespace CompositeService.Web.Resources.Enums.Currencies {
     using System;
     
     
@@ -21,14 +21,14 @@ namespace CompositeService.Web.Resources.Enums.ServiceCurrencies {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "4.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    public class ServiceCurrencyResources {
+    public class CurrencyResources {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal ServiceCurrencyResources() {
+        internal CurrencyResources() {
         }
         
         /// <summary>
@@ -38,7 +38,7 @@ namespace CompositeService.Web.Resources.Enums.ServiceCurrencies {
         public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("CompositeService.Web.Resources.Enums.ServiceCurrencies.ServiceCurrencyResources", typeof(ServiceCurrencyResources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("CompositeService.Web.Resources.Enums.Currencies.CurrencyResources", typeof(CurrencyResources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;

@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
+namespace CompositeService.Web.Resources.Enums.Languages {
     using System;
     
     
@@ -21,24 +21,24 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "4.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class ProfileLanguageResources {
+    public class LanguageResources {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal ProfileLanguageResources() {
+        internal LanguageResources() {
         }
         
         /// <summary>
         ///   Returns the cached ResourceManager instance used by this class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
+        public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("CompositeService.Web.Resources.Enums.ProfileLanguages.ProfileLanguageResources", typeof(ProfileLanguageResources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("CompositeService.Web.Resources.Enums.Languages.LanguageResources", typeof(LanguageResources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -50,7 +50,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         ///   resource lookups using this strongly typed resource class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
+        public static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -62,7 +62,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Arabic.
         /// </summary>
-        internal static string Ar {
+        public static string Ar {
             get {
                 return ResourceManager.GetString("Ar", resourceCulture);
             }
@@ -71,7 +71,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Bulgarian.
         /// </summary>
-        internal static string Bg {
+        public static string Bg {
             get {
                 return ResourceManager.GetString("Bg", resourceCulture);
             }
@@ -80,7 +80,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Bosnian.
         /// </summary>
-        internal static string Bs {
+        public static string Bs {
             get {
                 return ResourceManager.GetString("Bs", resourceCulture);
             }
@@ -89,7 +89,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Czech.
         /// </summary>
-        internal static string Cs {
+        public static string Cs {
             get {
                 return ResourceManager.GetString("Cs", resourceCulture);
             }
@@ -98,7 +98,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Danish.
         /// </summary>
-        internal static string Da {
+        public static string Da {
             get {
                 return ResourceManager.GetString("Da", resourceCulture);
             }
@@ -107,7 +107,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to German.
         /// </summary>
-        internal static string De {
+        public static string De {
             get {
                 return ResourceManager.GetString("De", resourceCulture);
             }
@@ -116,7 +116,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Greek.
         /// </summary>
-        internal static string El {
+        public static string El {
             get {
                 return ResourceManager.GetString("El", resourceCulture);
             }
@@ -125,7 +125,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to English.
         /// </summary>
-        internal static string En {
+        public static string En {
             get {
                 return ResourceManager.GetString("En", resourceCulture);
             }
@@ -134,7 +134,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Spanish.
         /// </summary>
-        internal static string Es {
+        public static string Es {
             get {
                 return ResourceManager.GetString("Es", resourceCulture);
             }
@@ -143,7 +143,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Estonian.
         /// </summary>
-        internal static string Et {
+        public static string Et {
             get {
                 return ResourceManager.GetString("Et", resourceCulture);
             }
@@ -152,7 +152,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Finnish.
         /// </summary>
-        internal static string Fi {
+        public static string Fi {
             get {
                 return ResourceManager.GetString("Fi", resourceCulture);
             }
@@ -161,7 +161,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to French.
         /// </summary>
-        internal static string Fr {
+        public static string Fr {
             get {
                 return ResourceManager.GetString("Fr", resourceCulture);
             }
@@ -170,7 +170,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Hindi.
         /// </summary>
-        internal static string Hi {
+        public static string Hi {
             get {
                 return ResourceManager.GetString("Hi", resourceCulture);
             }
@@ -179,7 +179,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Croatian.
         /// </summary>
-        internal static string Hr {
+        public static string Hr {
             get {
                 return ResourceManager.GetString("Hr", resourceCulture);
             }
@@ -188,7 +188,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Hungarian.
         /// </summary>
-        internal static string Hu {
+        public static string Hu {
             get {
                 return ResourceManager.GetString("Hu", resourceCulture);
             }
@@ -197,7 +197,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Italian.
         /// </summary>
-        internal static string It {
+        public static string It {
             get {
                 return ResourceManager.GetString("It", resourceCulture);
             }
@@ -206,7 +206,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Japanese.
         /// </summary>
-        internal static string Ja {
+        public static string Ja {
             get {
                 return ResourceManager.GetString("Ja", resourceCulture);
             }
@@ -215,7 +215,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Georgian.
         /// </summary>
-        internal static string Ka {
+        public static string Ka {
             get {
                 return ResourceManager.GetString("Ka", resourceCulture);
             }
@@ -224,7 +224,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Korean.
         /// </summary>
-        internal static string Ko {
+        public static string Ko {
             get {
                 return ResourceManager.GetString("Ko", resourceCulture);
             }
@@ -233,7 +233,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Lithuanian.
         /// </summary>
-        internal static string Lt {
+        public static string Lt {
             get {
                 return ResourceManager.GetString("Lt", resourceCulture);
             }
@@ -242,7 +242,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Latvian.
         /// </summary>
-        internal static string Lv {
+        public static string Lv {
             get {
                 return ResourceManager.GetString("Lv", resourceCulture);
             }
@@ -251,7 +251,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Macedonian.
         /// </summary>
-        internal static string Mk {
+        public static string Mk {
             get {
                 return ResourceManager.GetString("Mk", resourceCulture);
             }
@@ -260,7 +260,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Dutch.
         /// </summary>
-        internal static string Nl {
+        public static string Nl {
             get {
                 return ResourceManager.GetString("Nl", resourceCulture);
             }
@@ -269,7 +269,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Norwegian.
         /// </summary>
-        internal static string No {
+        public static string No {
             get {
                 return ResourceManager.GetString("No", resourceCulture);
             }
@@ -278,7 +278,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Polish.
         /// </summary>
-        internal static string Pl {
+        public static string Pl {
             get {
                 return ResourceManager.GetString("Pl", resourceCulture);
             }
@@ -287,7 +287,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Portuguese.
         /// </summary>
-        internal static string Pt {
+        public static string Pt {
             get {
                 return ResourceManager.GetString("Pt", resourceCulture);
             }
@@ -296,7 +296,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Romanian.
         /// </summary>
-        internal static string Ro {
+        public static string Ro {
             get {
                 return ResourceManager.GetString("Ro", resourceCulture);
             }
@@ -305,7 +305,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Russian.
         /// </summary>
-        internal static string Ru {
+        public static string Ru {
             get {
                 return ResourceManager.GetString("Ru", resourceCulture);
             }
@@ -314,7 +314,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Slovak.
         /// </summary>
-        internal static string Sk {
+        public static string Sk {
             get {
                 return ResourceManager.GetString("Sk", resourceCulture);
             }
@@ -323,7 +323,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Slovenian.
         /// </summary>
-        internal static string Sl {
+        public static string Sl {
             get {
                 return ResourceManager.GetString("Sl", resourceCulture);
             }
@@ -332,7 +332,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Serbian.
         /// </summary>
-        internal static string Sr {
+        public static string Sr {
             get {
                 return ResourceManager.GetString("Sr", resourceCulture);
             }
@@ -341,7 +341,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Swedish.
         /// </summary>
-        internal static string Sv {
+        public static string Sv {
             get {
                 return ResourceManager.GetString("Sv", resourceCulture);
             }
@@ -350,7 +350,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Turkish.
         /// </summary>
-        internal static string Tr {
+        public static string Tr {
             get {
                 return ResourceManager.GetString("Tr", resourceCulture);
             }
@@ -359,7 +359,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Ukrainian.
         /// </summary>
-        internal static string Uk {
+        public static string Uk {
             get {
                 return ResourceManager.GetString("Uk", resourceCulture);
             }
@@ -368,7 +368,7 @@ namespace CompositeService.Web.Resources.Enums.ProfileLanguages {
         /// <summary>
         ///   Looks up a localized string similar to Chinese.
         /// </summary>
-        internal static string Zh {
+        public static string Zh {
             get {
                 return ResourceManager.GetString("Zh", resourceCulture);
             }

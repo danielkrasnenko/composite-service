@@ -1,5 +1,6 @@
 using Serilog;
 using CompositeService.Web;
+using CompositeService.Web.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,5 +19,7 @@ app.MapGet("/health/ready", () => "Healthy");
 app.MapGet("/health/live", () => "Healthy");
 
 app.MapControllers();
+
+app.WarmUpCaches();
 
 app.Run();

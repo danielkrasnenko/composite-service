@@ -7,17 +7,19 @@ public class GetAppConfigurationResponse
     public EnumsResponse Enums { get; set; } = null!;
 
     public MappingsResponse Mappings { get; set; } = null!;
+
+    public CollectionsResponse Collections { get; set; } = null!;
 }
 
 public class EnumsResponse
 {
-    public List<EnumResponse<ProfileLanguage>> ProfileLanguages { get; set; } = null!;
+    public List<EnumResponse<Language>> Languages { get; set; } = null!;
+
+    public List<CurrencyEnumResponse<Currency>> Currencies { get; set; } = null!;
 
     public List<EnumResponse<Profession>> Professions { get; set; } = null!;
 
     public List<EnumResponse<Specialization>> Specializations { get; set; } = null!;
-
-    public List<CurrencyEnumResponse<ServiceCurrency>> ServiceCurrencies { get; set; } = null!;
 
     public List<EnumResponse<ServiceTier>> ServiceTiers { get; set; } = null!;
 
@@ -42,4 +44,11 @@ public class MappingsResponse
 {
     public IReadOnlyDictionary<Profession, IReadOnlyList<Specialization>> ProfessionToSpecializations { get; set; } =
         null!;
+}
+
+public class CollectionsResponse
+{
+    public IReadOnlyCollection<Language> ProfileLanguages { get; set; } = null!;
+
+    public IReadOnlyCollection<Currency> ServiceCurrencies { get; set; } = null!;
 }
